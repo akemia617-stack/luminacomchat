@@ -118,3 +118,12 @@ if (!janela.hidden) campo.focus();
 }
 });
 }
+function adicionarMensagem(texto, tipo) {
+const mensagens = document.getElementById("lumina-mensagens");
+const mensagem = document.createElement("div");
+mensagem.className = `lumina-mensagem ${tipo}`;
+mensagem.textContent = texto;
+mensagens.appendChild(mensagem);
+mensagens.scrollTop = mensagens.scrollHeight;
+return mensagem;
+}
